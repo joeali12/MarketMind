@@ -1,5 +1,8 @@
 # MarketMind — How I Think About the Backend
 
+> **Backend language: Python** · FastAPI · scikit-learn · PostgreSQL/session store patterns  
+> Same language as Nasaq (Python), different domain: retail analytics + AI boundary — not an ERP.
+
 Portfolio-facing notes on the security-relevant design of MarketMind.
 
 ## Problem
