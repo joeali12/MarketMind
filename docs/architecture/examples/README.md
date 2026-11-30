@@ -1,4 +1,4 @@
-# Portfolio examples
+# Examples
 
 | File | Idea |
 |------|------|

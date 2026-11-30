@@ -200,6 +200,6 @@ Units: **eligible positive spend** over 90 days in **GBP (£)** (UCI dataset des
 
 Dataset terms follow UCI. Project code is MIT — see `LICENSE`.
 
-## Portfolio notes
+## Backend design notes
 
-Architecture thinking + short examples for recruiters: [`docs/portfolio/THINKING.md`](docs/portfolio/THINKING.md).
+Architecture thinking and short API examples: [`docs/architecture/THINKING.md`](docs/architecture/THINKING.md).
